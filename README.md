@@ -1,6 +1,6 @@
 # importroute
 
-[![Tests](https://github.com/anishpentyala/importroute/actions/workflows/tests.yml/badge.svg)](https://github.com/anishpentyala/importroute/actions)
+[![Tests](https://github.com/zq9hlt0/importroute/actions/workflows/tests.yml/badge.svg)](https://github.com/zq9hlt0/importroute/actions)
 
 Explain where a Python name would be found in an explicit, ordered set of directories, without importing the target package.
 
